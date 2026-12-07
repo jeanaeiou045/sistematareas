@@ -19,9 +19,7 @@
                         {% if task.descripcion %}
                             <p class="mt-2 mb-1">{{ task.descripcion }}</p>
                         {% endif %}
-                        {% if task.importante %}
-                            <p class="mb-0">{{ task.importante }}</p>
-                        {% endif %}
+                        <p class="mb-0">{{ task.importante }}</p>
                         {% if task.datecompleted %}
                             <small class="text-muted">{{ task.datecompleted|date:'M j Y:i' }}</small>
                         {% endif %}
